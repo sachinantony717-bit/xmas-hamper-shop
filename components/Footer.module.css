@@ -1,0 +1,18 @@
+.footer {
+    background-color: var(--color-primary);
+    color: white;
+    padding: 2rem 1rem;
+    margin-top: 4rem;
+    text-align: center;
+}
+
+.link {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 0.9rem;
+    text-decoration: underline;
+    margin-left: 1rem;
+}
+
+.link:hover {
+    color: white;
+}
